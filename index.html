@@ -77,7 +77,7 @@ details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:7
 <section id="intake"><div class="in"><h2>회원 신청 처리하기</h2><p class="lead">폼으로 들어온 신청을 하나씩 옮겨요. 종류 버튼으로 <span class="k" style="background:var(--edu)">교육</span> <span class="k" style="background:var(--dsd)">체험다이빙</span> <span class="k" style="background:var(--fun)">펀다이빙</span>만 골라 볼 수 있어요.</p>
 <figure><img src="img/intake.png" width="1410" height="1090" loading="lazy" alt="회원 신청 대기열 화면. 대기, 등록 완료, 제외 탭과 신청 종류 버튼, 신청 목록"><figcaption>회원 신청 대기열. 교육·펀다이빙은 "회원으로 등록", 체험다이빙은 "일정에 추가"가 떠요.</figcaption></figure>
 <div class="two"><div><h3>교육, 펀다이빙</h3><ol><li><a href="https://scubazone-admin.vercel.app/intake" target="_blank" rel="noopener">신청 카드</a>에서 "회원으로 등록"을 눌러요.</li><li><b>회원번호는 비워둬요.</b> 다음 J번호가 자동으로 붙어요. 정해둔 번호가 있을 때만 직접 적어요.</li><li>여권번호, 연락처를 확인하고 "회원 등록"을 눌러요.</li><li><a href="https://scubazone-admin.vercel.app/members" target="_blank" rel="noopener">회원 목록</a>에서 그 회원의 <b>픽업 장소</b>를 채워요. 일정의 픽업은 여기서 가져와요.</li><li><a href="https://scubazone-admin.vercel.app/schedule" target="_blank" rel="noopener">일정 관리</a>에서 "일정 추가"로 일정을 넣어요. <b>회원 등록만으로는 일정이 안 들어가요.</b></li></ol></div>
-<div><h3>체험다이빙</h3><ol><li><a href="https://scubazone-admin.vercel.app/intake" target="_blank" rel="noopener">신청 카드</a>에서 "일정에 추가"를 눌러요.</li><li>서로 일행으로 적은 분들은 한 팀으로 같이 불러와요. 안 오는 분은 이름을 빼고 저장해요. 뺀 분의 신청은 대기에 남아요.</li><li>시간, 강사, 픽업을 확인해요. 픽업은 "?"로 떠요. 메모의 숙소를 보고 골라요.</li><li>메모의 <b>건강 체크</b>와 요청사항을 꼭 읽어요.</li><li>저장하면 DSD 번호가 붙고 신청은 등록 완료로 넘어가요. DSD는 회원 통계에서 빠져요.</li></ol></div></div>
+<div><h3>체험다이빙</h3><ol><li><a href="https://scubazone-admin.vercel.app/intake" target="_blank" rel="noopener">신청 카드</a>에서 "일정에 추가"를 눌러요.</li><li>서로 일행으로 적은 분들은 한 팀으로 같이 불러와요. 안 오는 분은 이름을 빼고 저장해요. 뺀 분의 신청은 대기에 남아요.</li><li>시간, 강사, 픽업을 확인해요. 픽업은 "?"로 떠요. 메모의 숙소를 보고 골라요.</li><li>메모의 <b>건강 체크</b>와 요청사항을 꼭 읽어요.</li><li>저장하면 DSD 번호가 붙고, <b>폼에 적은 여권번호와 연락처도 회원정보에 같이 들어가요.</b> 신청은 등록 완료로 넘어가요. DSD는 회원 통계에서 빠져요.</li></ol></div></div>
 <p class="tip"><b>제외하기 전에 신청 날짜를 보세요.</b> 몇 주 뒤에 올 손님이 섞여 있을 수 있어요. 잘못 제외했으면 "제외" 탭에서 "대기로 되돌리기"를 눌러요.</p><figure><img style="max-width:min(100%,640px)" src="img/dsd.png" width="960" height="1120" loading="lazy" alt="체험다이빙 신청에서 열린 일정 추가 화면. 날짜, 카테고리, 손님 이름이 채워져 있고 픽업은 물음표"><figcaption>체험다이빙에서 "일정에 추가"를 누른 화면. 픽업 "?"를 꼭 바꿔주세요.</figcaption></figure>
 </div></section>
 
@@ -104,13 +104,13 @@ details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:7
 
 <section id="permit"><div class="in"><h2>퍼밋 명단 받기</h2>
 <p class="lead">일정에 들어 있는 사람으로 명단을 만들어요. 일정을 먼저 다 넣고 받아주세요.</p>
-<ol style="margin-top:20px"><li><a href="https://scubazone-admin.vercel.app/schedule" target="_blank" rel="noopener">일정 관리</a>에서 <b>퍼밋 명단</b>을 눌러요.</li><li><b>날짜를 확인해요.</b> 다르면 날짜를 바꾸고 "조회"를 눌러요.</li><li><b>일반 펀/교육용</b>과 <b>보트다이빙용</b> 중에서 골라요.</li><li><b>빨간 "확인 필요"를 봐요.</b> 이름이 있으면 회원 목록의 "정보 보기/수정"에서 빠진 정보를 채우고 다시 열어요.</li><li><b>인원수가 맞는지 보고</b> "엑셀 다운로드"를 눌러요. 같은 팀은 같은 색으로 나와요.</li></ol>
+<ol style="margin-top:20px"><li><a href="https://scubazone-admin.vercel.app/schedule" target="_blank" rel="noopener">일정 관리</a>에서 <b>퍼밋 명단</b>을 눌러요.</li><li><b>날짜를 확인해요.</b> 다르면 날짜를 바꾸고 "조회"를 눌러요.</li><li><b>일반 펀/교육용</b>과 <b>보트다이빙용</b> 중에서 골라요.</li><li><b>빨간 "확인 필요"를 봐요.</b> 두 명단 모두 떠요. 이름이 있으면 회원 목록의 "정보 보기/수정"에서 빠진 정보를 채우고 다시 열어요.</li><li><b>인원수가 맞는지 보고</b> "엑셀 다운로드"를 눌러요. 같은 팀은 같은 색으로 나와요.</li></ol>
 <figure><img src="img/permit.png" width="1890" height="1230" loading="lazy" alt="퍼밋 명단 화면. 날짜, 일반 펀/교육용과 보트다이빙용 버튼, 확인 필요 안내, 팀별 색으로 칠한 명단"><figcaption>퍼밋 명단. 빨간 상자에 빠진 정보가 나와요. 오른쪽 위에서 엑셀을 받아요.</figcaption></figure>
 <h3 style="margin-top:36px">엑셀에 들어가는 정보</h3>
 <dl><dt>일반 펀/교육용</dt><dd>그날 일정이 있는 모든 사람. 영문 이름과 성, 생년월일, 국적, 성별, 여권번호, Diving/Training 구분, 숙소구분, 방 번호, 보호자 여권번호와 국적, 일정, 강사</dd>
 <dt>보트다이빙용</dt><dd>보트다이빙 손님만 사이트별로. 영문 이름과 성, 여권번호가 채워져요. Box No., Weight Belt, Payment, Pick up, Remark는 직접 적는 빈칸이에요.</dd>
 <dt>비어 있을 때</dt><dd>숙소구분은 "House", 방 번호는 0으로 들어가요. 국적이 비어도 알려주지 않으니 직접 봐요.</dd></dl>
-<div class="must"><h3>받기 전에 꼭 확인하세요</h3><ul style="margin-top:14px"><li><b>보트다이빙용에는 "확인 필요"가 안 떠요.</b> 이름이나 여권번호가 빈칸인 사람이 없는지 직접 봐주세요.</li><li><b>체험다이빙 손님(DSD)은 이름만 있어요.</b> 회원 목록에서 "DSD만"을 누르고 영문 이름, 생년월일, 여권번호를 채워요.</li><li><b>받은 엑셀에는 여권번호가 들어 있어요.</b> 필요한 곳에만 보내고, 다 쓰면 지워주세요.</li></ul></div>
+<div class="must"><h3>받기 전에 꼭 확인하세요</h3><ul style="margin-top:14px"><li><b>"확인 필요"가 남아 있으면 엑셀에도 빈칸으로 나와요.</b> 먼저 채우고 받아주세요.</li><li><b>폼을 안 낸 체험다이빙 손님(DSD)은 이름만 있어요.</b> 폼을 받은 손님은 "일정에 추가"로 넣으면 자동으로 채워져요. 이름만 적어 넣었다면 회원 목록에서 "DSD만"을 누르고 영문 이름, 생년월일, 여권번호를 채워요.</li><li><b>받은 엑셀에는 여권번호가 들어 있어요.</b> 필요한 곳에만 보내고, 다 쓰면 지워주세요.</li></ul></div>
 </div></section>
 
 <section id="members"><div class="in"><h2>회원 관리</h2>
